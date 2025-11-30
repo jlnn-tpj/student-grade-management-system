@@ -1,0 +1,15 @@
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\bin\Debug\GradesDB.mdf
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\bin\Debug\GradesDB_log.ldf
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\bin\Debug\GradeManagerApp.exe.config
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\bin\Debug\GradeManagerApp.exe
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\bin\Debug\GradeManagerApp.pdb
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.csproj.AssemblyReference.cache
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.LoginForm.resources
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.Properties.Resources.resources
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.csproj.GenerateResource.cache
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.csproj.CoreCompileInputs.cache
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.exe
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.pdb
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.StudentForm.resources
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.TeacherForm.resources
+C:\Users\iAdmin\source\repos\GradeManagerApp\GradeManagerApp\obj\Debug\GradeManagerApp.AdminForm.resources
